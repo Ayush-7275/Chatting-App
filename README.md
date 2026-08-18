@@ -39,7 +39,7 @@ Users can join chat rooms and exchange messages instantly with a smooth, auto-sc
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/your-username/realtime-chat-app.git
+git clone https://github.com/ayush-7275/realtime-chat-app.git
 cd realtime-chat-app
 
 
